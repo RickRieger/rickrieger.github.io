@@ -304,6 +304,10 @@ const exercises = [
     name: 'Wait, I Object! (objects)',
     code: 'https://github.com/RickRieger/wait-i-object',
   },
+  {
+    name: 'Objective Reasoning (functions with objects)',
+    code: 'https://github.com/RickRieger/objective-reasoning',
+  },
 ];
 
 // ---------------------------------------------------------------------
