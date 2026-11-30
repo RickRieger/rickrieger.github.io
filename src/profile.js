@@ -300,6 +300,10 @@ const exercises = [
     name: 'Midterm Problems',
     code: 'https://github.com/RickRieger/midterm-problems',
   },
+  {
+    name: 'Wait, I Object! (objects)',
+    code: 'https://github.com/RickRieger/wait-i-object',
+  },
 ];
 
 // ---------------------------------------------------------------------
