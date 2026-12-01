@@ -325,6 +325,11 @@ const exercises = [
     url: 'https://rickrieger.github.io/this-might-be-a-domb-idea/',
     code: 'https://github.com/RickRieger/this-might-be-a-domb-idea',
   },
+  {
+    name: 'DOMosaur (first event listeners)',
+    url: 'https://rickrieger.github.io/domosaur/',
+    code: 'https://github.com/RickRieger/domosaur',
+  },
 ];
 
 // ---------------------------------------------------------------------
