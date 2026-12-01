@@ -316,6 +316,10 @@ const exercises = [
     name: 'Objectively Funcy (functions that change objects)',
     code: 'https://github.com/RickRieger/objectively-funcy',
   },
+  {
+    name: 'Array of Radioactive Mutants (array mutation)',
+    code: 'https://github.com/RickRieger/array-of-radioactive-mutants',
+  },
 ];
 
 // ---------------------------------------------------------------------
