@@ -345,6 +345,11 @@ const exercises = [
     url: 'https://rickrieger.github.io/domination/',
     code: 'https://github.com/RickRieger/domination',
   },
+  {
+    name: 'Just How We Roll (dice roller with mean, median and mode)',
+    url: 'https://rickrieger.github.io/just-how-we-roll/',
+    code: 'https://github.com/RickRieger/just-how-we-roll',
+  },
 ];
 
 // ---------------------------------------------------------------------
