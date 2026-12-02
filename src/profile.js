@@ -184,7 +184,14 @@ const miscellaneous = [
     url: 'https://rickrieger.github.io/gitHubCopyCat/',
     url_github_frontend: 'https://github.com/RickRieger/gitHubCopyCat',
   },
-  { id: 'misc1', name: 'jQuery Jeopardy', tags: ['jQuery'], url: 'https://rickrieger.github.io/jquery-jeopardy/' },
+  {
+    id: 'misc1',
+    name: 'jQuery Jeopardy',
+    description: 'A playable Jeopardy game from real episodes: animated board, Daily Doubles, sounds, forgiving answer matching and a saved score (Code Immersives, 2021; updated 2023).',
+    tags: ['jQuery'],
+    url: 'https://rickrieger.github.io/jquery-jeopardy/',
+    url_github_frontend: 'https://github.com/RickRieger/jquery-jeopardy',
+  },
   {
     id: 'misc2',
     name: 'BS Paint',
