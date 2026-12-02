@@ -330,6 +330,11 @@ const exercises = [
     url: 'https://rickrieger.github.io/domosaur/',
     code: 'https://github.com/RickRieger/domosaur',
   },
+  {
+    name: 'Pong (animation loop, bouncing ball)',
+    url: 'https://rickrieger.github.io/pong/',
+    code: 'https://github.com/RickRieger/pong',
+  },
 ];
 
 // ---------------------------------------------------------------------
