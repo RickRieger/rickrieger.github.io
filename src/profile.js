@@ -384,6 +384,11 @@ const exercises = [
     url: 'https://rickrieger.github.io/todom/',
     code: 'https://github.com/RickRieger/todom',
   },
+  {
+    name: 'BootstrAPI (fetch from three APIs: dogs, weather, jokes; Bootstrap)',
+    url: 'https://rickrieger.github.io/bootstrapi/',
+    code: 'https://github.com/RickRieger/bootstrapi',
+  },
 ];
 
 // ---------------------------------------------------------------------
