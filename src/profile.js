@@ -360,6 +360,11 @@ const exercises = [
     url: 'https://rickrieger.github.io/emoji-translator/',
     code: 'https://github.com/RickRieger/emoji-translator',
   },
+  {
+    name: 'Holy Media Queries, Batman! (responsive layout with media queries)',
+    url: 'https://rickrieger.github.io/holy-media-queries-batman-flexbox/',
+    code: 'https://github.com/RickRieger/holy-media-queries-batman-flexbox',
+  },
 ];
 
 // ---------------------------------------------------------------------
