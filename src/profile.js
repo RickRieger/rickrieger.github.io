@@ -208,7 +208,14 @@ const miscellaneous = [
     url: 'https://rickrieger.github.io/i-need-space/',
     url_github_frontend: 'https://github.com/RickRieger/i-need-space',
   },
-  { id: 'misc4', name: 'Recipe Finder', tags: ['JavaScript', 'API'], url: 'https://rickrieger.github.io/final_project-/' },
+  {
+    id: 'misc4',
+    name: 'Recipe Finder',
+    description: 'My front-end final project: search recipes by name or ingredient, or browse 17 regions and 14 categories, with lazy loading as you scroll (Code Immersives, 2021).',
+    tags: ['JavaScript', 'API'],
+    url: 'https://rickrieger.github.io/final_project-/',
+    url_github_frontend: 'https://github.com/RickRieger/final_project-',
+  },
   {
     id: 'misc5',
     name: 'Drum Machine',
