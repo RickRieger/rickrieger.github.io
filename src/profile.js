@@ -355,6 +355,11 @@ const exercises = [
     url: 'https://rickrieger.github.io/calculator/',
     code: 'https://github.com/RickRieger/calculator',
   },
+  {
+    name: 'Emoji Translator (form inputs, radio buttons, live updates)',
+    url: 'https://rickrieger.github.io/emoji-translator/',
+    code: 'https://github.com/RickRieger/emoji-translator',
+  },
 ];
 
 // ---------------------------------------------------------------------
