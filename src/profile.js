@@ -350,6 +350,11 @@ const exercises = [
     url: 'https://rickrieger.github.io/just-how-we-roll/',
     code: 'https://github.com/RickRieger/just-how-we-roll',
   },
+  {
+    name: 'Calculator (chained operations, keyboard support, responsive grid)',
+    url: 'https://rickrieger.github.io/calculator/',
+    code: 'https://github.com/RickRieger/calculator',
+  },
 ];
 
 // ---------------------------------------------------------------------
