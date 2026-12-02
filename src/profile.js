@@ -372,6 +372,11 @@ const exercises = [
     url: 'https://rickrieger.github.io/holy-media-queries-batman-flexbox/',
     code: 'https://github.com/RickRieger/holy-media-queries-batman-flexbox',
   },
+  {
+    name: 'ToDOM (to-do list: add, edit, complete, delete)',
+    url: 'https://rickrieger.github.io/todom/',
+    code: 'https://github.com/RickRieger/todom',
+  },
 ];
 
 // ---------------------------------------------------------------------
