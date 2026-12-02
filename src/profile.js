@@ -193,7 +193,14 @@ const miscellaneous = [
     url: 'https://rickrieger.github.io/bs-paint/',
     url_github_frontend: 'https://github.com/RickRieger/bs-paint',
   },
-  { id: 'misc3', name: 'Satellite Finder', tags: ['JavaScript', 'API'], url: 'https://rickrieger.github.io/i-need-space/' },
+  {
+    id: 'misc3',
+    name: 'Satellite Finder',
+    description: 'When can I see a satellite? Type a city and a NORAD number to get its next three visible passes, using two chained APIs (Code Immersives, 2021).',
+    tags: ['JavaScript', 'API'],
+    url: 'https://rickrieger.github.io/i-need-space/',
+    url_github_frontend: 'https://github.com/RickRieger/i-need-space',
+  },
   { id: 'misc4', name: 'Recipe Finder', tags: ['JavaScript', 'API'], url: 'https://rickrieger.github.io/final_project-/' },
   {
     id: 'misc5',
