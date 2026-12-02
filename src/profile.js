@@ -203,7 +203,14 @@ const miscellaneous = [
     url: 'https://rickrieger.github.io/drum-machine/',
     url_github_frontend: 'https://github.com/RickRieger/drum-machine',
   },
-  { id: 'misc6', name: 'Hacker News Clone', tags: ['JavaScript', 'API'], url: 'https://rickrieger.github.io/hacker-snooze/' },
+  {
+    id: 'misc6',
+    name: 'Hacker News Clone',
+    description: 'The top 100 Hacker News stories with comments and top / new / ask / show / jobs tabs, from the Hacker News API (Code Immersives, 2021).',
+    tags: ['JavaScript', 'API'],
+    url: 'https://rickrieger.github.io/hacker-snooze/',
+    url_github_frontend: 'https://github.com/RickRieger/hacker-snooze',
+  },
 ];
 
 // Small bootcamp exercises: one text-only card. Add one line per exercise.
