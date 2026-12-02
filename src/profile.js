@@ -195,7 +195,14 @@ const miscellaneous = [
   },
   { id: 'misc3', name: 'Satellite Finder', tags: ['JavaScript', 'API'], url: 'https://rickrieger.github.io/i-need-space/' },
   { id: 'misc4', name: 'Recipe Finder', tags: ['JavaScript', 'API'], url: 'https://rickrieger.github.io/final_project-/' },
-  { id: 'misc5', name: 'Drum Machine', tags: ['JavaScript'], url: 'https://rickrieger.github.io/drum-machine/' },
+  {
+    id: 'misc5',
+    name: 'Drum Machine',
+    description: 'Browser drum machine with an 8-beat loop, quarter-beat timing, nine instruments and a swinging metronome (Code Immersives, 2021).',
+    tags: ['JavaScript'],
+    url: 'https://rickrieger.github.io/drum-machine/',
+    url_github_frontend: 'https://github.com/RickRieger/drum-machine',
+  },
   { id: 'misc6', name: 'Hacker News Clone', tags: ['JavaScript', 'API'], url: 'https://rickrieger.github.io/hacker-snooze/' },
 ];
 
