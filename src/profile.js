@@ -438,6 +438,10 @@ const exercises = [
     name: 'Express Intro (first Express app: EJS pages, static files, route parameters)',
     code: 'https://github.com/RickRieger/express-intro-hw',
   },
+  {
+    name: 'Express Todo API (create and read routes, route parameters, JSON bodies)',
+    code: 'https://github.com/RickRieger/express-cr-hw',
+  },
 ];
 
 // ---------------------------------------------------------------------
