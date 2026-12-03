@@ -430,6 +430,10 @@ const exercises = [
     name: 'Callback Intro, Part 2 (filter, reject, uniq, reduce)',
     code: 'https://github.com/RickRieger/callback-intro-incomplete-part-2',
   },
+  {
+    name: 'Node fs Homework (server that creates, copies and removes files)',
+    code: 'https://github.com/RickRieger/node-fs-hw',
+  },
 ];
 
 // ---------------------------------------------------------------------
