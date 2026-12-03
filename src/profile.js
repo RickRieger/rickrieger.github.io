@@ -446,6 +446,10 @@ const exercises = [
     name: 'Express Product API (full CRUD routes, EJS home page)',
     code: 'https://github.com/RickRieger/express-app-practice',
   },
+  {
+    name: 'Express Games API (full CRUD with validation, find by name)',
+    code: 'https://github.com/RickRieger/express-games-hw',
+  },
 ];
 
 // ---------------------------------------------------------------------
