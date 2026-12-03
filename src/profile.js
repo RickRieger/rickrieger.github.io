@@ -426,6 +426,10 @@ const exercises = [
     name: 'Callback Intro, Part 1 (first, last, each, indexOf, map)',
     code: 'https://github.com/RickRieger/callback-intro-incomplete-part-1',
   },
+  {
+    name: 'Callback Intro, Part 2 (filter, reject, uniq, reduce)',
+    code: 'https://github.com/RickRieger/callback-intro-incomplete-part-2',
+  },
 ];
 
 // ---------------------------------------------------------------------
