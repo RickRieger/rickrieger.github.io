@@ -442,6 +442,10 @@ const exercises = [
     name: 'Express Todo API (create and read routes, route parameters, JSON bodies)',
     code: 'https://github.com/RickRieger/express-cr-hw',
   },
+  {
+    name: 'Express Product API (full CRUD routes, EJS home page)',
+    code: 'https://github.com/RickRieger/express-app-practice',
+  },
 ];
 
 // ---------------------------------------------------------------------
