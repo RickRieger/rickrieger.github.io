@@ -454,6 +454,10 @@ const exercises = [
     name: 'Recipe API with MongoDB (Express, Mongoose, first database app)',
     code: 'https://github.com/RickRieger/homework-practice-mongodb',
   },
+  {
+    name: 'Product and User API with MongoDB (Express, Mongoose, bcrypt passwords)',
+    code: 'https://github.com/RickRieger/product-practice-mongodb',
+  },
 ];
 
 // ---------------------------------------------------------------------
