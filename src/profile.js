@@ -462,6 +462,10 @@ const exercises = [
     name: 'Suggestion Box API with MongoDB (Express, Mongoose)',
     code: 'https://github.com/RickRieger/backend-api',
   },
+  {
+    name: 'Sign-up and Login API, commented line by line (Express, MongoDB, bcrypt, JWT)',
+    code: 'https://github.com/RickRieger/commented-work',
+  },
 ];
 
 // ---------------------------------------------------------------------
