@@ -475,6 +475,11 @@ const exercises = [
     name: 'Todo API behind the React todo app (Express, MongoDB, hosted on Render)',
     code: 'https://github.com/RickRieger/todo-backend',
   },
+  {
+    name: 'Intro React App: my first React page (components, state and props)',
+    url: 'https://rickrieger.github.io/intro-react-app/',
+    code: 'https://github.com/RickRieger/intro-react-app',
+  },
 ];
 
 // ---------------------------------------------------------------------
