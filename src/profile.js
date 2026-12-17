@@ -490,6 +490,11 @@ const exercises = [
     url: 'https://rickrieger.github.io/react-rebuild/',
     code: 'https://github.com/RickRieger/react-rebuild',
   },
+  {
+    name: 'React Imager: photo viewer with thumbnails, random, back and forward',
+    url: 'https://rickrieger.github.io/react-imager/',
+    code: 'https://github.com/RickRieger/react-imager',
+  },
 ];
 
 // ---------------------------------------------------------------------
